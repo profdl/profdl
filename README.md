@@ -2,7 +2,7 @@
 
 ### Drawing & Canvas Tools
 
-- **[tldraw-bezier-shape](https://github.com/profdl/tldraw-bezier-shape)** — A bezier curve drawing plugin for [tldraw](https://tldraw.dev). `TypeScript` · _Active — updated Oct 2025_
+- **[tldraw-bezier-shape](https://github.com/profdl/tldraw-bezier-shape)** — A bezier curve custom shape/tool for [tldraw](https://tldraw.dev). `TypeScript` · _Active — updated Oct 2025_
 
 ### Photoshop Plugins
 
